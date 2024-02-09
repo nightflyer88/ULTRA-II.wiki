@@ -18,7 +18,6 @@ Für den Bau des ULTRA II werden folgende Werkzeuge benötigt:
 
 
 Folgende Klebstoffe werden benötigt:
-![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Vorbereitung/Klebstoffe.png)
 
 * Dünnflüssiger Sekundenkleber mit Aktivator-Spray
 * Weissleim
