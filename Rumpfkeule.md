@@ -46,7 +46,7 @@ Alles sauber und rund verschleifen.
 
 ![](https://github.com/nightflyer88/ULTRA-II/blob/main/Rumpf/R20.jpg)
 
-[https://github.com/nightflyer88/ULTRA-II/wiki/Leitwerksträger](Weiter mit dem Leitwerksträger)
+![https://github.com/nightflyer88/ULTRA-II/wiki/Leitwerksträger](Weiter mit dem Leitwerksträger)
 
 Nachdem der Leitwerksträger montiert ist, kann die Rumpfkeule wahlweise gespachtelt und lackiert werden, mit Folie bespannt, oder mit Seide überzogen werden. 
 ![](https://github.com/nightflyer88/ULTRA-II/blob/main/Rumpf/R21.jpg)
