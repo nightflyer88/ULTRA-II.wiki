@@ -10,7 +10,7 @@ Features:
 - Vorgepfeilte Flügelgeometrie, dadurch wird das Kreisflugverhalten markant verbessert, der induzierte Widerstand wird reduziert, dadurch werden höhere Starthöhen erreicht
 - 4-Klappen Spoiler, erzeugt eine brachiale Bremsleistung und erlaubt einen steilen Landeanflug
 - Schichtrumpf und stabilerer CFK-Heckausleger, dadurch wird die Stabilität und Alltagstauglichkeit weiter erhöht
-- profilierte Pendel Seiten- und Höhenruder
+- profilierte Pendel Seiten- und Höhenruder, Anlenkung mit Seil und Feder
 - bewährte Flügelbefestigung mit Magnet und Hebelanlenkung der Spoiler
   
 
