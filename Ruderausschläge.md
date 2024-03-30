@@ -1,18 +1,22 @@
 ### Seitenruder
 
 Ausschlag: +/- 45°
+
 Expo: 40%
 
 ### Höhenruder
 
-Ausschlag: +/- 15-20°
+Ausschlag: +/- 20mm (ca. 15-20°)
+
 Expo: 20%
+
 
 ### Spoiler
 
 Ausschlag: 90°
-Bei voll ausgefahrenem Spoiler ca. 8% Höhenruder dazumischen
+
+Bei voll ausgefahrenem Spoiler ca. +6mm Höhenruder dazumischen
 
 ### Startphase
 
-Während dem Hochstart ca. 1.5mm Tiefenruder trimmen
+Während dem Hochstart ca. -3mm Tiefenruder trimmen
