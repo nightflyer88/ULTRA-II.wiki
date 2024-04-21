@@ -30,7 +30,7 @@ Zurück zu F3L: Da keine Wölbklappen erlaubt sind, muss mit einem "fixen" Profi
   
 Da nicht nur das Profil entscheidend ist, sondern auch die Flächengeometrie, wurden schnell erkannt, dass bei negativer Pfeilungen der Widerstand noch einmal etwas reduziert werden konnte. Auch Vorteile beim Auftrieb und der Kreisflugeigenschaften ergeben sich aus dieser Flügelgeometrie. 
 
-Entstanden ist letztendlich eine sauber abgestimmte vorgepfeilte Fläche mit dem bewährten AG35-38 Strak vom Luftfahrtingenieur Mark Drela. Das Steuergefühl nur mit Seitenruder ist Hervorragend und kommt dem mit Querruder bei F3K bereits sehr nahe.
+Entstanden ist letztendlich eine sauber abgestimmte vorgepfeilte Fläche mit dem bewährten AG35-38 Strak vom Luftfahrtingenieur Mark Drela. Das Steuergefühl nur mit Seitenruder ist hervorragend und kommt dem mit Querruder bei F3K bereits sehr nahe.
 
 ![](https://github.com/nightflyer88/ULTRA-II/blob/main/Entwicklung/CL_CD%407ms.png)
 
