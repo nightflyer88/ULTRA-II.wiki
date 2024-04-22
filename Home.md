@@ -28,7 +28,9 @@ Bei der Entwicklung des ULTRA II war das aerodynamische Zeil die Gleit- und Stei
 
 Zurück zu F3L: Da keine Wölbklappen erlaubt sind, muss mit einem "fixen" Profil der gesamte Geschwindigkeitsbereich abgedeckt werden. Ein BC70 oder ein AG35 liefert in unserem Fall die besseren Auftriebswerte beim Thermikkurbeln als seine dünneren Kollegen. Um bei windigeren Verhältnissen gut gegen den Wind anzukommen, kann mit einem negativen Anstellwinkel von etwa 1-2° der Widerstand deutlich reduziert werden. Ab einer Fluggeschwindigkeit von 17m/s und einem Anstellwinkel von -2° erzeugt ein AG35 weniger Widerstand als ein BC70, AG24 oder ein AG40 und erreicht trotzdem noch eine Auftriebskraft von 5N, hingegen das BC70 erreicht nur noch die hälfte an Auftrieb. In die Praxis übersetzt bedeutet dies, das mit einem AG35 auf tiefe getrimmtes Modell besser gegen den Wind ankommt und weniger Höhe verliert als ein gleiches Modell mit BC70 oder AG24 Profil.
 
-![](https://github.com/nightflyer88/ULTRA-II/blob/main/Entwicklung/CL-CD_Vx_Airfoils.png)
+![](https://github.com/nightflyer88/ULTRA-II/blob/main/Entwicklung/CL-CD_Vx_Airfoils_a0.png)
+
+![](https://github.com/nightflyer88/ULTRA-II/blob/main/Entwicklung/CL-CD_Vx_Airfoils_a2.png)
 
 ![](https://github.com/nightflyer88/ULTRA-II/blob/main/Entwicklung/CD_Vx_Airfoils.png)
   
