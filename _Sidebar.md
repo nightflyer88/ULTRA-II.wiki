@@ -1,7 +1,6 @@
 ## [Übersicht](https://github.com/nightflyer88/ULTRA-II/wiki)
 
 ### Bau
-* [Stückliste](https://github.com/nightflyer88/ULTRA-II/wiki/Stückliste)
 * Nicht enthalten
   * [Werkzeuge & Klebstoffe](https://github.com/nightflyer88/ULTRA-II/wiki/Werkzeuge-&-Klebstoffe)
   * [RC Komponenten](https://github.com/nightflyer88/ULTRA-II/wiki/RC-Komponenten)
