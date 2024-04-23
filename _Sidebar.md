@@ -5,7 +5,6 @@
   * [Werkzeuge & Klebstoffe](https://github.com/nightflyer88/ULTRA-II/wiki/Werkzeuge-&-Klebstoffe)
   * [RC Komponenten](https://github.com/nightflyer88/ULTRA-II/wiki/RC-Komponenten)
   * [Bügelfolie](https://github.com/nightflyer88/ULTRA-II/wiki/Bügelfolie)
-* [Vorbereitung](https://github.com/nightflyer88/ULTRA-II/wiki/Vorbereitung)
 * [Schwerpunkt und Leitwerksmontagevorrichtung](https://github.com/nightflyer88/ULTRA-II/wiki/Schwerpunkt-und-Leitwerksmontagevorrichtung)
 * [Seitenleitwerk](https://github.com/nightflyer88/ULTRA-II/wiki/Seitenleitwerk)
 * [Höhenleitwerk](https://github.com/nightflyer88/ULTRA-II/wiki/Höhenleitwerk)
