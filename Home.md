@@ -22,6 +22,27 @@ Features:
 
 ![](https://github.com/nightflyer88/ULTRA-II/blob/main/ULTRA_II_Übersicht.jpg)
 
+![](https://github.com/nightflyer88/ULTRA-II/blob/main/U5.jpg)
+
+![](https://github.com/nightflyer88/ULTRA-II/blob/main/U6.jpeg)
+
+![](https://github.com/nightflyer88/ULTRA-II/blob/main/U7.jpeg)
+
+![](https://github.com/nightflyer88/ULTRA-II/blob/main/U8.jpeg)
+
+![](https://github.com/nightflyer88/ULTRA-II/blob/main/U9.jpeg)
+
+## Ballast
+
+Mit dem Ballast-Set sind folgende Ballastierungen möglich:
+* 82g
+* 149g
+* 216g
+
+![](https://github.com/nightflyer88/ULTRA-II/blob/main/U10.jpeg)
+
+![](https://github.com/nightflyer88/ULTRA-II/blob/main/U11.jpeg)
+
 ## Entwicklung
 
 Bei der Entwicklung des ULTRA II war das aerodynamische Zeil die Gleit- und Steigzahl zu erhöhen, sowie den Widerstand soweit wie möglich zu senken. Das Profil spielt hierbei eine zentrale Rolle, und es wurden unzählig miteinander verglichen. Bei der F3L Kategorie bewegt sich der Geschwindigkeitsbereich in einem sehr tiefen Bereich bei ungefähr 7-20m/s (25-72Km/h), bei Thermik ca. 7-10m/s(25-36Km/h), im Speedflug bei Wind ca. 10-20m/s(36-72Km/h). Da der Profil-Trend bei aktuellen F3L-Modellen im moment Richtung F3K (dünne Hohlprofile) läuft wurde auch dieser Ansatz akribisch verfolgt. Als Beispiel der Profilstrak AG24-27 mit einer Dicke von 8.4-6.1% oder der Profilstrak AG40-43 mit einer Dicke von 8.0-6.5%. Beide erreichen zwar einen minimal tieferen Widerstand (CD) als ein AG35, jedoch ist auch der Auftrieb deutlich geringer. Der Geschwindigkeitsbereich bei F3K liegt bei etwa 25-130Km/h, die dünneren Profile sind im oberen Bereich klar im Vorteil und mit Hilfe der Wölbklappen kann der geringere Auftrieb im unteren Geschwindigkeitsbereich problemlos kompensiert werden.
