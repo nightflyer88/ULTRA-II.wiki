@@ -50,5 +50,5 @@ Da nicht nur das Profil entscheidend ist, sondern auch die Flächengeometrie, wu
 
 Entstanden ist letztendlich eine sauber abgestimmte vorgepfeilte Fläche mit dem bewährten AG35-38 Strak vom Luftfahrtingenieur Mark Drela. Das Steuergefühl nur mit Seitenruder ist hervorragend und kommt dem mit Querruder bei F3K bereits sehr nahe.
 
-In folgender Geschwindigkeitspolare, sind verschiedene Abfluggewichte aufgeführt:
+In folgender Polare, sind bei verschiedenen Abfluggewichten die entsprechenden Gleitzahlen aufgeführt:
 ![](https://github.com/nightflyer88/ULTRA-II/blob/main/Entwicklung/CL-CD_V.png)
