@@ -19,4 +19,4 @@ Bei voll ausgefahrenem Spoiler ca. +6mm Höhenruder dazumischen
 
 ### Startphase
 
-Während dem Hochstart ca. -3mm Tiefenruder trimmen
+Während dem Hochstart ca. -3mm Tiefenruder trimmen (ab Revision B nicht mehr erforderlich)
